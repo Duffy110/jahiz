@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-type="software" data-radius="soft" data-ground="sky" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جاهز: تجهيز سيرفرات ديسكورد مع البوتات من 99 ر.س</title>
+<meta name="description" content="نجهّز سيرفر ديسكورد كامل: رومات ورتب وبوتات تذاكر ومستويات وترحيب. 3 باقات بسعر ثابت من 99 ر.س، والتسليم يبدأ من 24 ساعة.">
+<meta property="og:site_name" content="جاهز">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:type" content="website">
+<meta property="og:title" content="تجهيز سيرفرات ديسكورد مع البوتات - جاهز">
+<meta property="og:description" content="رومات ورتب وبوتات مضبوطة على هوية سيرفرك. الأساسي 99 ر.س، المتقدم 199 ر.س، الاحترافي 349 ر.س.">
+<!-- og:image must become an absolute URL (https://<domain>/share.jpg) once the owner publishes -->
+<meta property="og:image" content="share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="أول شاشة في موقع جاهز: العنوان وزر الطلب ونافذة سيرفر ديسكورد مرتب">
+<meta name="twitter:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تجهيز سيرفرات ديسكورد مع البوتات - جاهز">
+<meta name="twitter:description" content="رومات ورتب وبوتات مضبوطة على هوية سيرفرك. الأساسي 99 ر.س، المتقدم 199 ر.س، الاحترافي 349 ر.س.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0d14">
+<!-- canonical and og:url stay out until the owner publishes the site -->
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  #bots .panel { --p-h: 264px; }
+  #steps .panel { --p-h: 260px; }
+  @media (max-width: 1023px) { #steps { --h: 2; } #pricing.g2 > .wrap { display: flex; flex-direction: column; row-gap: var(--s-8); } }
+  @media (max-width: 639px) { #bots .panel { --p-h: 160px; } #steps .panel { --p-h: 220px; } #bots, #steps, #faq, #pricing { --hm: 2; } #cmp-h, #pricing .cmp-wrap, .plan__for { display: none; } .card--plan .plan__care { margin-top: 4px; } .card--plan .rows { margin-top: 8px; } #pricing.g2 > .wrap { row-gap: var(--s-5); } #pricing .card.card--plan { padding-block: 16px; } #pricing .card--plan .rows > li { padding-block: 3px; line-height: 1.45; } .card--plan .rows > li { padding-block: 4px; } .card.card--plan { padding: 20px; } .cmp { font-size: 13px; } .card--plan .rows > li { font-size: 14px; line-height: 1.5; } .cmp th, .cmp td { padding: 6px 4px; } .card--plan .btn { margin-top: 12px; } .price { margin-top: 8px; } }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: software (company/design/05-redesign-plan.md)
+     deal: hero centred, nav nav-centre, close close-word, footer footer-dark, rhythm surface-pairs, buttons solid,
+     mark: the "ready" dot (replaces dots), ground sky (held still: flat sky), section grounds none
+     moments: word-highlight in #statement (one moment: unslop precedence, see .taste-skill/waivers.json) -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">انتقل إلى المحتوى</a>
+    <a class="nav__logo" href="#top" aria-label="جاهز، الصفحة الرئيسية">جاهز<span class="ready-dot" aria-hidden="true"></span></a>
+    <nav class="nav__links" aria-label="الأقسام">
+      <div class="nav__item"><a class="nav__link" href="#pricing">الباقات</a></div>
+      <div class="nav__item"><a class="nav__link" href="#steps">طريقة الطلب</a></div>
+      <div class="nav__item"><a class="nav__link" href="#care">الصيانة</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">الأسئلة</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="order.html">اطلب سيرفرك</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="افتح القائمة">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. HERO (centred): the offer, then the server window on the still sky frame -->
+  <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__c">
+        <h1 id="hero-h">تجهيز سيرفر ديسكورد لمجتمعك العربي</h1>
+        <p class="hero__lead">للستريمرز ومجتمعات الألعاب والمتاجر: نرتّب الرومات والرتب، ونشغّل البوتات على هوية سيرفرك. الباقات من 99&nbsp;ر.س، وتسليم الأساسي خلال 24&nbsp;ساعة.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="order.html">اطلب سيرفرك<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#pricing">قارن الباقات</a>
+        </div>
+        <p class="lead-note">تدفع <bdi dir="ltr">50%</bdi> قبل ما نبدأ، والباقي عند التسليم</p>
+      </div>
+      <div class="hero__window" data-story-frame>
+        <div class="srv ui" role="img" aria-label="نافذة سيرفر ديسكورد مرتب: عضو جديد يدخل، يوصله الترحيب، يضغط تحقق ويأخذ رتبة عضو" data-story>
+          <div class="srv__rail" aria-hidden="true"><span class="srv__tile is-on" title="سيرفرك">س</span><span class="srv__tile">ق</span><span class="srv__tile">+</span></div>
+          <div class="srv__chans" aria-hidden="true">
+            <div class="srv__name">سيرفرك<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+            <p class="srv__cat">المعلومات</p>
+            <div class="srv__ch is-open"><i>#</i>الترحيب</div><div class="srv__ch"><i>#</i>القوانين</div><div class="srv__ch"><i>#</i>الإعلانات</div>
+            <p class="srv__cat">المجتمع</p>
+            <div class="srv__ch"><i>#</i>الشات</div><div class="srv__ch"><i>#</i>الصور</div><div class="srv__ch"><i>#</i>المستويات</div>
+            <p class="srv__cat">الدعم</p>
+            <div class="srv__ch"><i>#</i>الدعم</div>
+            <p class="srv__cat">الصوتيات</p>
+            <div class="srv__ch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>غرفة اللعب</div>
+            <div class="srv__ch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>+ أنشئ رومك</div>
+          </div>
+          <div class="srv__main" aria-hidden="true">
+            <div class="srv__head"><b><i>#</i>الترحيب</b><span>ترحيب وتحقق للأعضاء الجدد</span></div>
+            <div class="srv__msgs">
+              <p class="srv__sys" data-step="1"><svg class="icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><bdi>saud_plays</bdi> دخل السيرفر</span></p>
+              <div class="msg" data-step="2"><span class="av av--bot">ت</span><div>
+                <div class="who"><b>الترحيب</b><span class="chip-bot">بوت</span><time class="ltr">21:04</time></div>
+                <div class="embed"><h4>أهلاً <bdi>saud_plays</bdi></h4>
+                  <p>اضغط تحقق عشان تفتح لك باقي الرومات، وبعدها اقرأ # القوانين</p>
+                  <div class="ebtns"><span class="ebtn ebtn--go" data-story-btn>تحقق</span></div>
+                </div>
+              </div></div>
+              <div class="msg" data-step="3"><span class="av av--bot">ت</span><div>
+                <div class="who"><b>الترحيب</b><span class="chip-bot">بوت</span><time class="ltr">21:05</time></div>
+                <div class="msg__body">تم التحقق. صارت عندك رتبة عضو.</div>
+                <div class="note-eph"><bdi>saud_plays</bdi> <span class="chip-role is-ready">عضو</span></div>
+              </div></div>
+            </div>
+            <div class="composer">اكتب رسالة في #الترحيب</div>
+          </div>
+          <div class="srv__members" aria-hidden="true">
+            <h5>الإدارة</h5>
+            <div class="mem"><span class="av av--admin">ع</span><span class="on"></span><bdi>abu_turki</bdi></div>
+            <div class="mem"><span class="av av--admin">غ</span><span class="on"></span><bdi>ghala.art</bdi></div>
+            <h5>الأعضاء</h5>
+            <div class="mem" data-step="3"><span class="av">س</span><span class="on"></span><bdi>saud_plays</bdi></div>
+            <h5>البوتات</h5>
+            <div class="mem"><span class="av av--bot">ت</span><span class="on"></span>الترحيب</div>
+            <div class="mem"><span class="av av--bot">ذ</span><span class="on"></span>التذاكر</div>
+            <div class="mem"><span class="av av--bot">م</span><span class="on"></span>المستويات</div>
+          </div>
+        </div>
+        <button class="story-pause" type="button" aria-label="أوقف الحركة" data-story-pause hidden>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- 2. SERVER (app-frame): the channel list beside the open #الدعم channel -->
+  <section class="section" id="server" aria-labelledby="server-h">
+    <div class="wrap">
+      <div class="grid">
+        <h2 class="span-5" id="server-h">كل روم في مكانه يوم التسليم</h2>
+        <p class="span-6 start-7 t-lead">كاتيجوريات بأسماء عربية واضحة، رتب تفصل الإدارة عن الأعضاء، وبوت تذاكر يستقبل طلبات الدعم</p>
+      </div>
+      <div class="ui app fill" role="img" aria-label="سيرفر مسلّم: قائمة الرومات بوظيفة كل روم والرتب، وروم الدعم مفتوح فيه بوت التذاكر وتذكرة عضو مع رد الإدارة">
+        <div class="app__pane app__pane--list" aria-hidden="true">
+          <div class="srv__name">سيرفرك<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+          <p class="srv__cat">المعلومات</p>
+          <div class="srv__ch"><i>#</i>الترحيب<small>ترحيب وتحقق</small></div>
+          <div class="srv__ch"><i>#</i>القوانين<small>قوانين السيرفر</small></div>
+          <div class="srv__ch"><i>#</i>الإعلانات<small>للإدارة فقط</small></div>
+          <p class="srv__cat">المجتمع</p>
+          <div class="srv__ch"><i>#</i>الشات<small>السوالف العامة</small></div>
+          <div class="srv__ch"><i>#</i>الصور<small>صور ومقاطع</small></div>
+          <div class="srv__ch"><i>#</i>المستويات<small>إشعارات <bdi>XP</bdi></small></div>
+          <p class="srv__cat">الدعم</p>
+          <div class="srv__ch is-open"><i>#</i>الدعم<small>افتح تذكرة</small></div>
+          <p class="srv__cat">الصوتيات</p>
+          <div class="srv__ch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>+ أنشئ رومك<small>روم صوتي مؤقت</small></div>
+          <p class="srv__cat">الرتب</p>
+          <div class="app__roles"><span class="chip-role r-owner">المالك</span><span class="chip-role r-admin">الإدارة</span><span class="chip-role r-vip">VIP</span><span class="chip-role">عضو</span></div>
+        </div>
+        <div class="app__pane app__pane--open" aria-hidden="true">
+          <div class="srv__head"><b><i>#</i>الدعم</b><span>افتح تذكرة</span></div>
+          <div class="srv__msgs">
+            <div class="msg"><span class="av av--bot">ذ</span><div>
+              <div class="who"><b>التذاكر</b><span class="chip-bot">بوت</span><time class="ltr">18:20</time></div>
+              <div class="embed"><h4>الدعم الفني</h4><p>عندك سؤال أو مشكلة؟ اضغط الزر وتنفتح لك تذكرة خاصة مع الإدارة.</p>
+                <div class="ebtns"><span class="ebtn ebtn--go">افتح تذكرة</span></div></div>
+            </div></div>
+            <p class="srv__sys"><svg class="icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>انفتحت <bdi dir="ltr">تذكرة-0001</bdi></span></p>
+            <div class="msg"><span class="av">س</span><div>
+              <div class="who"><b><bdi>saud_plays</bdi></b><time class="ltr">18:23</time></div>
+              <div class="msg__body">أبي أنضم للكلان، وش أسوي؟</div>
+            </div></div>
+            <div class="msg"><span class="av av--admin">ع</span><div>
+              <div class="who"><b class="r-admin"><bdi>abu_turki</bdi></b><span class="chip-role r-admin">الإدارة</span><time class="ltr">18:31</time></div>
+              <div class="msg__body">حياك، أرسل يوزرك في اللعبة وأضيفك اليوم</div>
+              <div class="ebtns"><span class="ebtn">اقفل التذكرة</span></div>
+            </div></div>
+            <p class="srv__sys"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>انقفلت التذكرة</span></p>
+          </div>
+          <div class="composer">اكتب رسالة في #الدعم</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. BOTS (features 2x2, two screens) -->
+  <section class="section g2" id="bots" aria-labelledby="bots-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="bots-h">البوتات اللي نركّبها في سيرفرك</h2>
+          <p>في المتقدم 4 بوتات مضبوطة على هوية سيرفرك، ومعها 10 بوتات تختار منها حسب باقتك</p>
+        </div>
+        <div class="grid">
+          <article class="card card--row span-6">
+            <h3>يحسب تفاعل الأعضاء بنقاط <bdi>XP</bdi></h3>
+            <p>كل رسالة في الشات تجمع نقاط، ولما يرتفع المستوى يوصل إشعار في # المستويات</p>
+            <div class="panel panel--flush" role="img" aria-label="رسالة بوت المستويات: saud_plays وصل المستوى 5">
+              <div class="frag" aria-hidden="true">
+                <div class="srv__head"><b><i>#</i>المستويات</b></div>
+                <div class="srv__msgs">
+                  <div class="msg"><span class="av av--bot">م</span><div>
+                    <div class="who"><b>المستويات</b><span class="chip-bot">بوت</span><time class="ltr">20:12</time></div>
+                    <div class="msg__body"><bdi>saud_plays</bdi> وصل المستوى 5</div>
+                    <div class="bar"><i></i></div>
+                    <div class="bar-meta"><span>المستوى 5</span><span><bdi dir="ltr">340 / 500</bdi> <bdi>XP</bdi></span></div>
+                  </div></div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="card card--row span-6">
+            <h3>يدير عملة خاصة بسيرفرك</h3>
+            <p>الأعضاء يجمعون العملة ويحوّلونها لبعض ويشترون بها من متجر السيرفر</p>
+            <div class="panel panel--flush" role="img" aria-label="رسالة بوت الاقتصاد: رصيدك 1,250 عملة وزر تحويل">
+              <div class="frag" aria-hidden="true">
+                <div class="srv__head"><b><i>#</i>الشات</b></div>
+                <div class="srv__msgs">
+                  <div class="msg"><span class="av av--bot">ق</span><div>
+                    <div class="who"><b>الاقتصاد</b><span class="chip-bot">بوت</span><time class="ltr">20:47</time></div>
+                    <div class="embed"><h4>رصيدك</h4><p><bdi dir="ltr">1,250</bdi> عملة</p>
+                      <div class="ebtns"><span class="ebtn ebtn--go">تحويل</span></div></div>
+                  </div></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card card--row span-6">
+          <h3>يفتح لكل عضو رومه الصوتي</h3>
+          <p>تدخل روم الإنشاء فينفتح لك روم باسمك، وينحذف لحاله لما يفضى</p>
+          <div class="panel panel--flush" role="img" aria-label="تحت الصوتيات: روم أنشئ رومك ثم روم saud_plays وفيه 3 أعضاء">
+            <div class="frag" aria-hidden="true">
+              <div class="voice">
+                <p class="srv__cat">الصوتيات</p>
+                <div class="srv__ch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>+ أنشئ رومك</div>
+                <div class="srv__ch is-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>روم <bdi>saud_plays</bdi></div>
+                <div class="voice__who">
+                  <span><span class="av">س</span><bdi>saud_plays</bdi></span>
+                  <span><span class="av av--admin">ع</span><bdi>abu_turki</bdi></span>
+                  <span><span class="av av--admin">غ</span><bdi>ghala.art</bdi></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card card--row span-6">
+          <h3>10 بوتات تختار منها</h3>
+          <p>الأساسي فيه بوتين، والمتقدم يضيف 4، والاحترافي يضيف بوتاً باسمك</p>
+          <div class="panel panel--flush" role="img" aria-label="سيرفرك في الوسط وحوله البوتات العشرة: تذاكر، مستويات XP، اقتصاد وعملات، تحقق، رومات صوتية مؤقتة، كلانات، ألعاب، موسيقى، اشتراكات VIP، إدارة الطاقم">
+            <div class="hub" aria-hidden="true">
+              <div class="hub__col"><span>تذاكر</span><span>مستويات <bdi>XP</bdi></span><span>اقتصاد وعملات</span><span>تحقق</span><span>رومات صوتية مؤقتة</span></div>
+              <div class="hub__core"><span class="ready-dot"></span>سيرفرك</div>
+              <div class="hub__col"><span>كلانات</span><span>ألعاب</span><span>موسيقى</span><span>اشتراكات <bdi>VIP</bdi></span><span>إدارة الطاقم</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. STATEMENT: the dealt moment (word-highlight), the price in lime -->
+  <section class="section" id="statement" data-moment="word-highlight" aria-labelledby="statement-h">
+    <div class="wrap">
+      <h2 class="mo-wh__text" id="statement-h">سعر ثابت من <strong>99&nbsp;ر.س</strong>، وتسليم يبدأ من 24&nbsp;ساعة</h2>
+      <p class="statement__sub">السعر ومدة التسليم وعدد التعديلات مكتوبة في كل باقة قبل ما تدفع</p>
+      <ul class="statement__plans" aria-label="الباقات باختصار">
+        <li><b>الأساسي</b><span>99&nbsp;ر.س</span><span>التسليم خلال 24&nbsp;ساعة</span><span>تعديل واحد</span></li>
+        <li><b>المتقدم</b><span>199&nbsp;ر.س</span><span>التسليم خلال 48&nbsp;ساعة</span><span>3 تعديلات</span></li>
+        <li><b>الاحترافي</b><span>349&nbsp;ر.س</span><span>التسليم خلال <bdi dir="ltr">3-5</bdi> أيام</span><span>تعديلات غير محدودة لمدة أسبوعين</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. STEPS -->
+  <section class="section" id="steps" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="steps-h">3 خطوات من الطلب إلى التسليم</h2>
+        <p>النموذج في الموقع، والباقي في ديسكورد. الموقع ما يرسل شي: تنسخ طلبك وتلصقه عندنا.</p>
+      </div>
+      <div class="grid">
+        <article class="card card--row span-4">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>تعبّي الطلب وتلصقه في ديسكورد</h3>
+          <p>تختار الباقة وتكتب اسم سيرفرك ونوعه والبوتات اللي تبيها، ثم تنسخ الطلب وتلصقه لنا</p>
+          <div class="panel panel--flush" role="img" aria-label="رسالة منك في روم طلبات: طلب جديد، المتقدم، 199 ر.س، سيرفر ألعاب">
+            <div class="frag" aria-hidden="true">
+              <div class="srv__head"><b><i>#</i>طلبات</b></div>
+              <div class="srv__msgs"><div class="msg"><span class="av av--you">أ</span><div>
+                <div class="who"><b>أنت</b><time class="ltr">19:02</time></div>
+                <div class="msg__body">طلب جديد · المتقدم · 199&nbsp;ر.س · سيرفر ألعاب</div>
+              </div></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="card card--row span-4">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>نتفق على التفاصيل ونبني السيرفر</h3>
+          <p>تدفع <bdi dir="ltr">50%</bdi> قبل ما نبدأ. نبدأ لما توصلنا الدفعة وكل المعلومات وصلاحية أدمن مؤقتة، وما نطلب كلمة مرور حسابك.</p>
+          <div class="panel panel--flush" role="img" aria-label="قائمة البناء: إنشاء الرومات تم، ضبط الرتب والصلاحيات تم، تشغيل البوتات جارٍ، رسالة الترحيب جارٍ">
+            <div class="frag" aria-hidden="true">
+              <ul class="checklist">
+                <li>إنشاء الرومات<em class="is-done">تم</em></li>
+                <li>ضبط الرتب والصلاحيات<em class="is-done">تم</em></li>
+                <li>تشغيل البوتات<em>جارٍ…</em></li>
+                <li>رسالة الترحيب<em>جارٍ…</em></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="card card--row span-4">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>تستلم وتجرب وتطلب تعديلاتك</h3>
+          <p>ترسل تعديلاتك في رسالة وحدة، ثم تدفع الباقي. نسحب صلاحياتنا، والسيرفر يبقى ملكك.</p>
+          <div class="panel panel--flush" role="img" aria-label="رسالة تسليم: سيرفرك جاهز، الباقة المتقدم، التعديلات المتبقية 3">
+            <div class="frag" aria-hidden="true">
+              <div class="srv__msgs"><div class="embed"><h4><span class="ready-dot"></span>سيرفرك جاهز</h4>
+                <dl><div><dt>الباقة</dt><dd>المتقدم</dd></div><div><dt>التعديلات المتبقية</dt><dd>3</dd></div></dl>
+                <div class="ebtns"><span class="ebtn ebtn--go">أرسل تعديلاتك</span></div></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PRICING (surface band, two screens: the plans, then the comparison) -->
+  <section class="section g2 ground-alt" id="pricing" aria-labelledby="pricing-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head section-head--split">
+          <div>
+            <h2 id="pricing-h">الباقات والأسعار</h2>
+            <p>تدفع مرة وحدة، والسعر ثابت من أول رسالة. الصيانة الشهرية إضافة اختيارية.</p>
+          </div>
+          <div class="price-switch tabs" role="group" aria-label="طريقة عرض الأسعار" data-care-switch>
+            <button class="tab" type="button" aria-pressed="true" data-care="0">بدون صيانة<small>تدفع مرة وحدة</small></button>
+            <button class="tab" type="button" aria-pressed="false" data-care="1">مع الصيانة الشهرية<small><bdi dir="ltr">+39</bdi>&nbsp;ر.س في الشهر</small></button>
+          </div>
+        </div>
+        <div class="grid plans">
+          <article class="card card--plan span-4">
+            <div class="plan__top"><h3>الأساسي</h3></div>
+            <p class="plan__for">لسيرفر جديد يحتاج ترتيب وبوتين</p>
+            <p class="price"><b>99</b><span>ر.س</span><small>مرة وحدة</small></p>
+            <p class="plan__care" data-care-line><bdi dir="ltr">+39</bdi>&nbsp;ر.س/شهر للصيانة</p>
+            <a class="btn btn--secondary" href="order.html?plan=basic" data-plan-link>اطلب الأساسي</a>
+            <ul class="rows">
+              <li>رومات وكاتيجوريات مرتبة</li><li>رتب وصلاحيات</li><li>رسالة ترحيب</li>
+              <li>2 بوت جاهز: تذاكر، وترحيب/تحقق</li><li>التسليم خلال 24&nbsp;ساعة</li><li>تعديل واحد</li>
+            </ul>
+          </article>
+          <article class="card card--plan span-4 is-featured">
+            <div class="plan__top"><h3>المتقدم</h3><span class="badge">ننصح به</span></div>
+            <p class="plan__for">لمجتمع نشط يحتاج بوتات تفاعل</p>
+            <p class="price"><b>199</b><span>ر.س</span><small>مرة وحدة</small></p>
+            <p class="plan__care" data-care-line><bdi dir="ltr">+39</bdi>&nbsp;ر.س/شهر للصيانة</p>
+            <a class="btn btn--primary" href="order.html?plan=advanced" data-plan-link>اطلب المتقدم</a>
+            <ul class="rows">
+              <li>كل اللي في الأساسي</li><li>4 بوتات: تذاكر، مستويات، اقتصاد وعملات، رومات صوتية مؤقتة</li><li>البوتات مضبوطة على هوية السيرفر</li>
+              <li>تصميم بانرات ورسائل</li><li>التسليم خلال 48&nbsp;ساعة</li><li>3 تعديلات</li>
+            </ul>
+          </article>
+          <article class="card card--plan span-4">
+            <div class="plan__top"><h3>الاحترافي</h3></div>
+            <p class="plan__for">بوت باسمك، وأوامر على كيفك</p>
+            <p class="price"><b>349</b><span>ر.س</span><small>مرة وحدة</small></p>
+            <p class="plan__care" data-care-line><bdi dir="ltr">+39</bdi>&nbsp;ر.س/شهر للصيانة</p>
+            <a class="btn btn--secondary" href="order.html?plan=pro" data-plan-link>اطلب الاحترافي</a>
+            <ul class="rows">
+              <li>كل اللي في المتقدم</li><li>بوت مخصص باسمك وصورتك</li><li>أوامر خاصة حسب طلبك</li>
+              <li>لوحة إعدادات بالأزرار</li><li>التسليم خلال <bdi dir="ltr">3-5</bdi> أيام</li><li>تعديلات غير محدودة لمدة أسبوعين</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+      <div class="group">
+        <h3 id="cmp-h">مقارنة الباقات</h3>
+        <div class="cmp-wrap" role="region" aria-label="جدول مقارنة الباقات" tabindex="0">
+          <table class="cmp">
+            <caption class="sr-only">مقارنة بين باقات الأساسي والمتقدم والاحترافي</caption>
+            <thead><tr><th scope="col">الميزة</th><th scope="col">الأساسي</th><th scope="col" class="is-featured-col">المتقدم</th><th scope="col">الاحترافي</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">السعر</th><td class="num">99&nbsp;ر.س</td><td class="num is-featured-col">199&nbsp;ر.س</td><td class="num">349&nbsp;ر.س</td></tr>
+              <tr><th scope="row">مدة التسليم</th><td>24&nbsp;ساعة</td><td class="is-featured-col">48&nbsp;ساعة</td><td><bdi dir="ltr">3-5</bdi> أيام</td></tr>
+              <tr><th scope="row">رومات ورتب ورسالة ترحيب</th><td><svg class="yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="مشمول"><path d="M20 6 9 17l-5-5"/></svg></td><td class="is-featured-col"><svg class="yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="مشمول"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="مشمول"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+              <tr><th scope="row">البوتات</th><td>2: تذاكر، ترحيب/تحقق</td><td class="is-featured-col"><bdi dir="ltr">+ 4</bdi>: تذاكر، مستويات، اقتصاد، رومات صوتية مؤقتة</td><td><bdi dir="ltr">+</bdi> بوت مخصص باسمك</td></tr>
+              <tr><th scope="row">تصميم بانرات ورسائل</th><td><svg class="no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" role="img" aria-label="غير مشمول"><path d="M6 12h12"/></svg></td><td class="is-featured-col"><svg class="yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="مشمول"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="مشمول"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+              <tr><th scope="row">أوامر خاصة ولوحة إعدادات بالأزرار</th><td><svg class="no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" role="img" aria-label="غير مشمول"><path d="M6 12h12"/></svg></td><td class="is-featured-col"><svg class="no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" role="img" aria-label="غير مشمول"><path d="M6 12h12"/></svg></td><td><svg class="yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="مشمول"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+              <tr><th scope="row">التعديلات</th><td>1</td><td class="is-featured-col">3</td><td>غير محدودة لمدة أسبوعين</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="price-notes">
+          <p>تدفع <bdi dir="ltr">50%</bdi> قبل ما نبدأ، والباقي عند التسليم. نتفق على طريقة الدفع في ديسكورد.</p>
+          <p>مدة التسليم تبدأ بعد الدفعة المقدمة ووصول كل المعلومات · <a class="link" href="terms.html#delivery">شروط التسليم</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CARE (split, the surface band's second section) -->
+  <section class="section ground-alt" id="care" aria-labelledby="care-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 care-text">
+          <h2 id="care-h">الصيانة الشهرية بـ 39&nbsp;ر.س</h2>
+          <p class="care-lead">إضافة اختيارية بعد التسليم. تشتغل بوتاتك على استضافتنا، ونحدّثها ونصلح أعطالها.</p>
+          <ul class="rows care-list">
+            <li>استضافة البوتات</li><li>تحديثات عند الحاجة</li><li>إصلاح أي مشكلة في البوتات</li><li>تعديل بسيط واحد كل شهر</li>
+          </ul>
+          <div class="care-lines">
+            <p>ما نعطي رقم وقت تشغيل. نبذل جهدنا لإبقاء البوتات شغالة.</p>
+            <p>تلغيها متى ما تبي بإشعار قبل تاريخ التجديد. الشهر اللي بدأ ما يُسترجع.</p>
+          </div>
+          <div class="btn-row care-actions">
+            <a class="btn btn--secondary" href="order.html?plan=advanced&amp;care=1">اطلب سيرفرك مع الصيانة</a>
+            <a class="link" href="maintenance.html">اقرأ تفاصيل الصيانة</a>
+          </div>
+        </div>
+        <div class="span-6 start-7 frame-sky" role="img" aria-label="روم الصيانة: طلبك تغيير لون رتبة VIP، ورد جاهز بتم، وقائمة حالة البوتات كلها متصلة">
+          <div class="frag" aria-hidden="true">
+            <div class="srv__head"><b><i>#</i>الصيانة</b></div>
+            <div class="srv__msgs">
+              <div class="msg"><span class="av av--you">أ</span><div>
+                <div class="who"><b>أنت</b><time class="ltr">16:40</time></div>
+                <div class="msg__body">ممكن تغيّرون لون رتبة <bdi>VIP</bdi> للذهبي؟</div>
+              </div></div>
+              <div class="msg"><span class="av av--bot">ج</span><div>
+                <div class="who"><b>جاهز</b><time class="ltr">16:52</time></div>
+                <div class="msg__body">تم. هذا تعديلك البسيط لهالشهر.</div>
+              </div></div>
+            </div>
+            <p class="srv__cat status-head">حالة البوتات</p>
+            <div class="status-list">
+              <span>تذاكر<em>متصل</em></span><span>مستويات<em>متصل</em></span><span>اقتصاد<em>متصل</em></span><span>رومات صوتية<em>متصل</em></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FAQ (split, two screens, every answer open) -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section-head section-head--split faq-head">
+        <h2 id="faq-h">أسئلة قبل الطلب</h2>
+        <p>سؤالك مو هنا؟ <a class="link" href="#discord">راسلنا في ديسكورد</a></p>
+      </div>
+      <div class="grid faq-cols">
+        <div class="faq span-6">
+          <div class="faq__item"><h3>متى يوصلني السيرفر؟</h3><p>الأساسي خلال 24&nbsp;ساعة، المتقدم خلال 48&nbsp;ساعة، الاحترافي خلال <bdi dir="ltr">3-5</bdi> أيام. العد يبدأ لما توصلنا الدفعة المقدمة وكل المعلومات، وأي معلومة ناقصة توقف العد. <a href="terms.html#delivery">شروط التسليم</a></p></div>
+          <div class="faq__item"><h3>كيف أدفع؟</h3><p>تدفع <bdi dir="ltr">50%</bdi> قبل ما نبدأ، والباقي عند التسليم. نرسل لك طريقة الدفع في ديسكورد بعد ما نراجع طلبك. <a href="terms.html#payment">شروط الدفع</a></p></div>
+          <div class="faq__item"><h3>وش تحتاجون مني؟ وهل تطلبون كلمة المرور؟</h3><p>اسم السيرفر وفكرته، ألوانك أو هويتك لو عندك، وصلاحية أدمن مؤقتة أو دعوة بوت بصلاحيات محددة. كلمة مرور حسابك ما نطلبها أبداً. <a href="terms.html#data">بيانات العميل</a></p></div>
+          <div class="faq__item"><h3>من يملك السيرفر بعد التسليم؟</h3><p>أنت. الرومات والرتب والتصاميم اللي نسلّمها ملكك. كود البوتات يبقى عندنا، ولك حق استخدامها داخل سيرفرك. نسحب صلاحياتنا المؤقتة بعد الدفعة الأخيرة. <a href="terms.html#ownership">بند الملكية</a></p></div>
+        </div>
+        <div class="faq span-6">
+          <div class="faq__item"><h3>وين تشتغل البوتات بعد التسليم؟</h3><p>على استضافتنا خلال التسليم وفترة التعديلات. بعدها تحتاج الصيانة الشهرية 39&nbsp;ر.س، أو نساعدك تنقلها لاستضافة توفرها أنت. <a href="terms.html#hosting">بند الاستضافة</a></p></div>
+          <div class="faq__item"><h3>وش يعني تعديل؟</h3><p>رسالة وحدة فيها قائمة تغييرات على اللي اشتريته: ترتيب، أسماء، ألوان، إعدادات بوتات. الأساسي تعديل واحد، المتقدم 3، الاحترافي غير محدودة لمدة أسبوعين. بوت جديد أو ميزة جديدة ما تدخل في التعديل. <a href="terms.html#revisions">بند التعديلات</a></p></div>
+          <div class="faq__item"><h3>ولو غيّرت رأيي أو ما عجبني الشغل؟</h3><p>قبل ما نبدأ: نرجّع لك الدفعة المقدمة كاملة. بعد ما نبدأ: الدفعة ما ترجع، إلا لو تأخرنا عن الموعد بسبب منّا. بعد التسليم: ما فيه استرجاع، ونصلح أي شي ما يطابق باقتك ضمن تعديلاتك. <a href="terms.html#refund">سياسة الاسترجاع</a></p></div>
+          <div class="faq__item"><h3>ليش ما فيه آراء عملاء؟</h3><p>لأن جاهز مشروع جديد، وما نكتب آراء ما قالها أحد. اللي يحميك مكتوب: الأسعار، مدة التسليم، سياسة الاسترجاع، والدفع على دفعتين.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 9. CLOSE + FOOTER (close-word + footer-dark) -->
+<footer class="footer closing footer--dark" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">سيرفرك جاهز بدون وجع راس</h2><p class="t-lead">اختر باقتك من 99&nbsp;ر.س وعبّي الطلب، ونكمل معك في ديسكورد</p></div>
+        <a class="btn btn--primary" href="order.html">اطلب سيرفرك<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">جاهز</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top" aria-label="جاهز، الصفحة الرئيسية">جاهز<span class="ready-dot" aria-hidden="true"></span></a>
+          <p class="footer__lede">جاهز يجهّز سيرفرات ديسكورد مع البوتات. الباقات من 99&nbsp;ر.س مرة وحدة.</p>
+          <p id="discord"><a class="link" href="#discord">راسلنا في ديسكورد</a></p>
+        </div>
+        <div class="span-2 start-7 footer__col"><h3>الخدمة</h3><ul><li><a href="#pricing">الباقات</a></li><li><a href="#steps">طريقة الطلب</a></li><li><a href="maintenance.html">الصيانة الشهرية</a></li><li><a href="order.html">اطلب سيرفرك</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>المساعدة</h3><ul><li><a href="#faq">الأسئلة</a></li><li><a href="#discord">راسلنا في ديسكورد</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>قانوني</h3><ul><li><a href="terms.html">الشروط</a></li><li><a href="privacy.html">الخصوصية</a></li><li><a href="terms.html#refund">سياسة الاسترجاع</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 جاهز</span>
+        <span>جاهز خدمة مستقلة ولا ترتبط بديسكورد</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js" defer></script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+</body>
+</html>

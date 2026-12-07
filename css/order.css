@@ -1,0 +1,115 @@
+/* order.html: the three-step wizard on a surface panel (start side) beside the live preview of the
+   message the visitor will paste (end side). Fields per DESIGN.md Forms. */
+.order__head { max-width: 760px; }
+.order__layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-6); align-items: start; }
+@media (min-width: 1024px) { .order__layout { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
+
+.order__form { background: var(--g-alt); border: 1px solid var(--hair); border-radius: 20px; padding: var(--s-7); display: grid; gap: var(--s-6); }
+@media (max-width: 639px) { .order__form { padding: var(--s-5); border-radius: 18px; } }
+.order__form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.order__panel { display: grid; gap: var(--s-5); }
+.order__legend { font-size: 24px; font-weight: 500; color: var(--ink); margin-bottom: var(--s-2); padding: 0; }
+
+/* the step track: a 13px label (live) and a 2px track, lime for done steps, filling from the right */
+.order__track { display: grid; gap: var(--s-3); }
+.order__track-label { font-size: 13px; font-weight: 500; color: var(--muted); }
+.order__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); }
+.order__steps li { border-top: 2px solid var(--hair-strong); }
+.order__steps li.is-done, .order__steps li.is-current { border-top-color: var(--action); }
+.order__steps li.is-current { border-top-color: var(--ink); }
+.order__steps li.is-done { border-top-color: var(--action); }
+.order__steps button { width: 100%; min-height: 44px; border: 0; background: none; color: var(--muted); font: 500 14px/1.4 var(--font-text); text-align: start; padding: var(--s-2) 0 0; cursor: pointer; transition: color 150ms var(--ease); }
+.order__steps button:hover, .order__steps [aria-current="step"] { color: var(--ink); }
+
+/* plan radio cards */
+.order__plans { display: grid; gap: var(--s-3); }
+.order__plan { position: relative; display: grid; gap: var(--s-2); padding: var(--s-4) var(--s-5); border: 1px solid var(--hair-strong); border-radius: 12px; background: var(--g-main); cursor: pointer; transition: border-color 150ms var(--ease), background-color 150ms var(--ease); }
+.order__plan:hover { border-color: rgba(238, 240, 245, .28); }
+.order__plan input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.order__plan:has(input:checked) { border-color: var(--action); box-shadow: inset 0 0 0 1px var(--action); }
+.order__plan:has(input:focus-visible) { outline: 2px solid var(--action); outline-offset: 2px; }
+.order__plan-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); }
+.order__plan-name { display: inline-flex; align-items: center; gap: var(--s-3); font-size: 20px; font-weight: 500; color: var(--ink); }
+.order__plan-name .badge { height: 24px; font-size: 13px; }
+.order__plan-price { font-size: 20px; font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.order__plan-desc { font-size: 15px; line-height: 1.7; color: var(--text); }
+
+/* the care add-on and the consent: a real checkbox in lime */
+.order__addon, .order__check { display: flex; align-items: flex-start; gap: var(--s-3); padding: var(--s-4) var(--s-5); border: 1px solid var(--hair); border-radius: 12px; cursor: pointer; }
+.order__check { padding: 0; border: 0; }
+.order__addon input, .order__check input, .order__chip input { accent-color: var(--action); width: 20px; height: 20px; margin: 4px 0 0; flex: none; }
+.order__addon-text { display: grid; gap: var(--s-1); font-size: 15px; line-height: 1.7; color: var(--text); }
+.order__addon-name { font-size: 17px; font-weight: 500; color: var(--ink); }
+.order__addon-price { color: var(--text); font-weight: 400; margin-inline-start: var(--s-2); white-space: nowrap; }
+.order__check span { font-size: 15px; line-height: 1.7; color: var(--text); }
+.order__check a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--hair-strong); text-underline-offset: 4px; }
+
+/* fields: 48px on the canvas, labels above, errors under (checked on next and copy) */
+.order__field { display: grid; gap: var(--s-2); }
+.order__label { display: flex; align-items: center; gap: var(--s-2); font-size: 14px; font-weight: 500; color: var(--ink); padding: 0; }
+.order__tag { font-size: 13px; font-weight: 400; color: var(--muted); }
+.order__input { width: 100%; min-height: 48px; padding: 0 var(--s-4); border: 1px solid var(--hair-strong); border-radius: 8px; background: var(--g-main); color: var(--ink); font: 400 16px/1.5 var(--font-text); transition: border-color 140ms var(--ease), box-shadow 140ms var(--ease); }
+.order__input::placeholder { color: var(--muted); }
+.order__input:focus { outline: none; border-color: var(--action); box-shadow: 0 0 0 3px rgba(218, 250, 156, .25); }
+.order__input:focus-visible { outline: none; }
+.order__input[aria-invalid="true"] { border-color: var(--error-text); }
+.order__input--ltr { text-align: end; font-family: var(--font-mono); }
+.order__input--ltr::placeholder { font-family: var(--font-text); }
+select.order__input { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: 20px 21px, 26px 21px; background-size: 6px 6px; background-repeat: no-repeat; padding-inline-end: 44px; }
+.order__textarea { padding: var(--s-3) var(--s-4); min-height: 120px; resize: vertical; }
+.order__hint { font-size: 14px; color: var(--muted); }
+.order__error { font-size: 14px; color: var(--error-text); min-height: 0; }
+.order__error:empty { display: none; }
+.order__live { font-size: 14px; color: var(--text); }
+.order__live:empty { display: none; }
+
+.order__chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.order__chip { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--hair-strong); border-radius: 8px; color: var(--text); font-size: 15px; cursor: pointer; transition: border-color 150ms var(--ease), color 150ms var(--ease); }
+.order__chip input { margin: 0; width: 16px; height: 16px; }
+.order__chip:has(input:checked) { border-color: var(--action); color: var(--ink); }
+.order__chip:has(input:focus-visible) { outline: 2px solid var(--action); outline-offset: 2px; }
+
+.order__subhead { font-size: 20px; font-weight: 500; color: var(--ink); }
+.order__sum { margin: 0; display: grid; }
+.order__sum > div { display: flex; justify-content: space-between; gap: var(--s-4); padding-block: var(--s-3); border-bottom: 1px solid var(--hair); }
+.order__sum dt { color: var(--text); font-size: 15px; }
+.order__sum dd { margin: 0; color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.order__edit { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.order__actions .btn { min-width: 200px; }
+.order__success { display: grid; gap: var(--s-4); padding: var(--s-5); border-radius: 12px; background: var(--g-main); border: 1px solid var(--hair); }
+.order__success:focus, .order__panel:focus { outline: none; }
+.order__success-text { display: flex; align-items: baseline; gap: var(--s-3); color: var(--ink); }
+.order__success-text .ready-dot { transform: translateY(-2px); }
+.order__manual { display: grid; gap: var(--s-2); }
+
+.order__nav { display: flex; gap: var(--s-3); justify-content: space-between; }
+.order__nav [data-next] { margin-inline-start: auto; }
+.order__draft { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3); padding-top: var(--s-4); border-top: 1px solid var(--hair); }
+.order__draft-msg { font-size: 14px; color: var(--muted); }
+.order__draft-btn { min-height: 44px; border: 0; background: none; color: var(--text); font: 500 14px/1 var(--font-text); text-decoration: underline; text-decoration-color: var(--hair-strong); text-underline-offset: 4px; cursor: pointer; padding: 0 var(--s-2); }
+.order__draft-btn:hover { color: var(--ink); }
+.order__confirm { flex-basis: 100%; display: grid; gap: var(--s-3); padding: var(--s-4); border-radius: 12px; background: var(--g-main); border-inline-start: 3px solid var(--warn); }
+.order__confirm p { color: var(--text); font-size: 15px; }
+
+/* the preview: the message the visitor will paste, in #طلبات */
+.order__side { display: grid; gap: var(--s-3); }
+@media (min-width: 1024px) { .order__side { position: sticky; top: calc(var(--nav) + var(--s-5)); } }
+.order__side-title { font-size: 14px; font-weight: 500; color: var(--muted); }
+.order__preview { background: var(--ui-bg); color: var(--ui-text); border: 1px solid var(--ui-line); border-radius: 12px; overflow: hidden; font: 400 14px/1.55 var(--font-text); }
+.order__preview .srv__head { height: 44px; }
+.order__empty { color: var(--ui-muted); font-size: 14px; }
+.order__text { margin: var(--s-2) 0 0; white-space: pre-wrap; word-break: break-word; font: 400 13px/1.7 var(--font-text); color: var(--ui-text); unicode-bidi: plaintext; text-align: right; } /* right, not start: plaintext makes the neutral "-----" lines LTR, so start would push them left */
+
+/* the phone: the preview gives way to a summary bar with the step's button */
+.order__bar { display: none; }
+@media (max-width: 639px) { .order__side { display: none; } }
+@media (max-width: 639px) {
+  .order__nav [data-next] { display: none; }
+  .order__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); position: fixed; inset: auto 0 0 0; z-index: 40; padding: var(--s-3) var(--gut) calc(var(--s-3) + env(safe-area-inset-bottom)); background: var(--g-main); border-top: 1px solid var(--hair); }
+  .order__bar-info { font-size: 14px; color: var(--ink); }
+  .order__bar .btn { flex: none; }
+  main > section.order { padding-bottom: calc(var(--s-9) + 72px); }
+  /* a field focused by Tab or by the error check scrolls clear of the fixed bar */
+  html:has(> body[data-page="order"]) { scroll-padding-block-end: 96px; }
+  .order__actions .btn, .order__edit .btn { width: 100%; }
+}

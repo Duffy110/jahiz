@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="جاهز - علامة">
+  <title>جاهز - علامة</title>
+  <rect width="96" height="96" rx="22" fill="#15171F"/>
+  <path d="M72 24L44 34C30 39 26 54 34 64C42 74 60 72 72 64" fill="none" stroke="#F3EFE6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="50" r="6" fill="#FF5A1F"/>
+  <rect x="68" y="72" width="7" height="7" rx="1.5" fill="#C8F03C"/>
+</svg>
+

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img"><title>جاهز</title>
+<g stroke="#15171F" stroke-width="2.5" stroke-linejoin="round">
+<path d="M32 6L54.5 19L32 32L9.5 19Z" fill="#F3EFE6"/>
+<path d="M9.5 19L32 32V58L9.5 45Z" fill="#3D4150"/>
+<path d="M32 32L54.5 19V45L32 58Z" fill="#FF5A1F"/>
+</g>
+<circle cx="19" cy="39" r="2.6" fill="#C8F03C"/>
+</svg>

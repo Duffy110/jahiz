@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>شعار جاهز: الجولة الثانية</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--text); font-family: var(--font-body); }
+    header { padding: 28px 20px 8px; max-width: 1100px; margin: auto; }
+    h1 { font-family: var(--font-display); font-size: 1.6rem; margin: 0 0 6px; }
+    header p { color: var(--text-2); margin: 0; line-height: 1.7; }
+    main { display: grid; gap: 20px; padding: 20px; max-width: 1100px; margin: auto; }
+    @media (min-width: 900px) { main { grid-template-columns: 1fr 1fr; } }
+    .c { background: var(--card); border: 1px solid var(--line-strong); border-radius: var(--r-lg); box-shadow: var(--shadow-hard); overflow: hidden; }
+    .c__head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+    .c__id { font-family: var(--font-mono); font-size: .85rem; background: var(--ink); color: var(--paper); padding: 3px 10px; border-radius: var(--r-pill); }
+    .c__who { font-size: .85rem; color: var(--muted); }
+    .lockups { display: grid; grid-template-columns: 1fr 1fr; }
+    .lockup { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 30px 14px; }
+    .lockup--ink { background: var(--ink); color: var(--paper); }
+    .lockup img { width: 52px; height: 52px; }
+    .word { font-family: "Readex Pro", sans-serif; font-weight: 700; font-size: 2.4rem; line-height: 1; letter-spacing: 0; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+    .tile { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 18px; }
+    .tile--ink { background: var(--ink); }
+    .tile img { display: block; }
+    .avatar { display: flex; justify-content: center; gap: 18px; padding: 18px; border-top: 1px solid var(--line); background: var(--paper-2); }
+    .avatar span { width: 72px; height: 72px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; box-shadow: 0 0 0 2px var(--card); }
+    .avatar img { width: 100%; height: 100%; }
+    .avatar small { display: block; text-align: center; font-size: .75rem; color: var(--muted); margin-top: 6px; }
+    .note { padding: 12px 18px 18px; color: var(--text-2); font-size: .92rem; line-height: 1.7; border-top: 1px solid var(--line); white-space: pre-line; }
+    .missing { color: var(--muted); font-family: var(--font-mono); font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>شعار "جاهز": الجولة الثانية</h1>
+    <p>اتجاهات جديدة كلياً. الكلمة مكتوبة بخط الموقع الحقيقي (Readex Pro) بدل الرسم اليدوي. كل مقترح: مع الكلمة على فاتح وغامق، ثم الرمز بأحجام 120 و64 و32، ثم شكله كصورة حساب دائرية.</p>
+  </header>
+  <main id="grid"></main>
+  <script>
+    const designers = { D: 'مصمم نظام التصميم: مونوجرام حروف', E: 'مصمم الهيدر: رمز هندسي', F: 'مصمم الواجهات: شخصية بوت' };
+    const ids = ['D-1','D-2','E-1','E-2','F-1','F-2'];
+    const notes = {};
+    const img = (src, size, alt) => `<img src="${src}" ${size ? `width="${size}" height="${size}"` : ''} alt="${alt}" onerror="this.outerHTML='<span class=missing>لا يوجد ملف</span>'">`;
+    async function loadNotes() {
+      for (const p of ['D','E','F']) {
+        try { const r = await fetch(`concepts-2/${p}-notes.md`, { cache: 'no-store' }); if (r.ok) notes[p] = await r.text(); } catch {}
+      }
+    }
+    function noteFor(id) {
+      const t = notes[id[0]]; if (!t) return '';
+      const lines = t.split('\n'); const i = lines.findIndex(l => l.includes(id)); if (i < 0) return '';
+      const out = []; for (let j = i; j < lines.length && out.length < 6; j++) { if (j > i && /[DEF]-\d/.test(lines[j]) && !lines[j].includes(id)) break; out.push(lines[j].replace(/^#+\s*/, '')); }
+      return out.join('\n').trim().replace(/[<>*]/g, '');
+    }
+    loadNotes().then(() => {
+      document.getElementById('grid').innerHTML = ids.map(id => `
+        <section class="c">
+          <div class="c__head"><span class="c__id">${id}</span><span class="c__who">${designers[id[0]]}</span></div>
+          <div class="lockups">
+            <div class="lockup">${img(`concepts-2/${id}-mark.svg`,52,id)}<span class="word">جاهز</span></div>
+            <div class="lockup lockup--ink">${img(`concepts-2/${id}-mark-dark.svg`,52,id)}<span class="word">جاهز</span></div>
+          </div>
+          <div class="row">
+            <div class="tile">${img(`concepts-2/${id}-mark.svg`,120,id)}${img(`concepts-2/${id}-mark.svg`,64,id)}${img(`concepts-2/${id}-mark.svg`,32,id)}</div>
+            <div class="tile tile--ink">${img(`concepts-2/${id}-mark-dark.svg`,120,id)}${img(`concepts-2/${id}-mark-dark.svg`,64,id)}${img(`concepts-2/${id}-mark-dark.svg`,32,id)}</div>
+          </div>
+          <div class="avatar">
+            <div><span>${img(`concepts-2/${id}-mark.svg`,0,id)}</span><small>صورة حساب</small></div>
+            <div><span>${img(`concepts-2/${id}-mark-dark.svg`,0,id)}</span><small>نسخة غامقة</small></div>
+          </div>
+          ${noteFor(id) ? `<div class="note">${noteFor(id)}</div>` : ''}
+        </section>`).join('');
+    });
+  </script>
+</body>
+</html>

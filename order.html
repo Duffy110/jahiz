@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-type="software" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اطلب سيرفرك - جاهز</title>
+<meta name="description" content="اختر باقتك واكتب بيانات سيرفرك وراجع طلبك في 3 خطوات، ثم انسخه والصقه لنا في ديسكورد. الموقع ما يرسل بياناتك.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0d14">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/order.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+</head>
+<body data-page="order">
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <div data-include="sections/nav.html"></div>
+  <main id="main">
+    <section class="page order" id="order" data-enter>
+      <div class="wrap">
+        <header class="page__head order__head">
+          <h1 class="page__title">طلب تجهيز سيرفرك</h1>
+          <p class="page__lead">3 خطوات: الباقة، بيانات السيرفر، المراجعة. الموقع ما يرسل شي؛ تنسخ الطلب وتلصقه لنا في ديسكورد.</p>
+          <noscript><p class="page__note">صفحة الطلب تحتاج <bdi>JavaScript</bdi>. فعّله من إعدادات متصفحك، أو <a href="#discord">راسلنا في ديسكورد</a> مباشرة.</p></noscript>
+        </header>
+
+        <div class="order__layout">
+          <form class="order__form" id="orderForm" novalidate autocomplete="off">
+            <div class="order__track" data-track>
+              <p class="order__track-label" aria-live="polite" data-step-label>الخطوة 1 من 3: الباقة</p>
+              <ol class="order__steps" aria-label="خطوات الطلب">
+                <li data-pipe-item="1"><button type="button" data-goto="1">الباقة</button></li>
+                <li data-pipe-item="2"><button type="button" data-goto="2">سيرفرك</button></li>
+                <li data-pipe-item="3"><button type="button" data-goto="3">المراجعة</button></li>
+              </ol>
+            </div>
+
+            <!-- STEP 1 -->
+            <fieldset class="order__panel" data-panel="1">
+              <legend class="order__legend">الباقة</legend>
+              <div class="order__plans" role="radiogroup" aria-label="الباقة" aria-describedby="err-plan" id="plan-group">
+                <label class="order__plan">
+                  <input type="radio" name="plan" value="basic">
+                  <span class="order__plan-top"><span class="order__plan-name">الأساسي</span><span class="order__plan-price"><span data-price="basic">99</span>&nbsp;ر.س</span></span>
+                  <span class="order__plan-desc">رومات ورتب وصلاحيات، رسالة ترحيب، 2 بوت جاهز. التسليم خلال 24&nbsp;ساعة، تعديل واحد.</span>
+                </label>
+                <label class="order__plan">
+                  <input type="radio" name="plan" value="advanced">
+                  <span class="order__plan-top"><span class="order__plan-name">المتقدم <span class="badge">ننصح به</span></span><span class="order__plan-price"><span data-price="advanced">199</span>&nbsp;ر.س</span></span>
+                  <span class="order__plan-desc">كل الأساسي <bdi dir="ltr">+ 4</bdi> بوتات على هوية سيرفرك، وتصميم بانرات ورسائل. التسليم خلال 48&nbsp;ساعة، 3 تعديلات.</span>
+                </label>
+                <label class="order__plan">
+                  <input type="radio" name="plan" value="pro">
+                  <span class="order__plan-top"><span class="order__plan-name">الاحترافي</span><span class="order__plan-price"><span data-price="pro">349</span>&nbsp;ر.س</span></span>
+                  <span class="order__plan-desc">كل المتقدم <bdi dir="ltr">+</bdi> بوت باسمك وصورتك، أوامر خاصة، ولوحة إعدادات بالأزرار. التسليم خلال <bdi dir="ltr">3-5</bdi> أيام، تعديلات غير محدودة لمدة أسبوعين.</span>
+                </label>
+              </div>
+              <p class="order__error" id="err-plan"></p>
+
+              <label class="order__addon">
+                <input type="checkbox" name="care" aria-describedby="care-desc">
+                <span class="order__addon-text">
+                  <span class="order__addon-name">أضف الصيانة الشهرية <span class="order__addon-price"><bdi dir="ltr">+39</bdi>&nbsp;ر.س/شهر</span></span>
+                  <span id="care-desc">استضافة البوتات، تحديثات، إصلاح أي مشكلة، وتعديل بسيط كل شهر. اشتراك منفصل عن سعر الباقة، وتلغيه بإشعار قبل تاريخ التجديد.</span>
+                </span>
+              </label>
+              <p class="order__live" aria-live="polite" data-choice-msg></p>
+            </fieldset>
+
+            <!-- STEP 2 -->
+            <fieldset class="order__panel" data-panel="2" hidden>
+              <legend class="order__legend">سيرفرك</legend>
+
+              <div class="order__field">
+                <label class="order__label" for="f-name">اسم السيرفر <span class="order__tag">مطلوب</span></label>
+                <input class="order__input" id="f-name" name="serverName" type="text" maxlength="60" required aria-describedby="err-name" placeholder="مثال: ديوانية القيمرز…">
+                <p class="order__error" id="err-name"></p>
+              </div>
+
+              <div class="order__field">
+                <label class="order__label" for="f-type">نوع السيرفر <span class="order__tag">مطلوب</span></label>
+                <select class="order__input" id="f-type" name="serverType" required aria-describedby="err-type">
+                  <option value="">اختر النوع…</option>
+                  <option>ألعاب</option><option>ستريمر</option><option>متجر</option><option>أكاديمية</option><option>مجتمع</option><option>غيره</option>
+                </select>
+                <p class="order__error" id="err-type"></p>
+              </div>
+
+              <fieldset class="order__field">
+                <legend class="order__label">البوتات اللي تبيها <span class="order__tag">اختياري</span></legend>
+                <p class="order__hint" id="hint-bots">اختر اللي يهمك. عدد البوتات يتحدد حسب الباقة، والباقي نتفق عليه في ديسكورد.</p>
+                <div class="order__chips">
+                  <label class="order__chip"><input type="checkbox" name="bots" value="تذاكر"><span>تذاكر</span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="مستويات XP"><span>مستويات <bdi>XP</bdi></span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="اقتصاد وعملات"><span>اقتصاد وعملات</span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="تحقق"><span>تحقق</span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="رومات صوتية مؤقتة"><span>رومات صوتية مؤقتة</span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="كلانات"><span>كلانات</span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="ألعاب"><span>ألعاب</span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="موسيقى"><span>موسيقى</span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="اشتراكات VIP"><span>اشتراكات <bdi>VIP</bdi></span></label>
+                  <label class="order__chip"><input type="checkbox" name="bots" value="إدارة الطاقم"><span>إدارة الطاقم</span></label>
+                </div>
+              </fieldset>
+
+              <div class="order__field">
+                <label class="order__label" for="f-notes">ألوانك وستايل السيرفر <span class="order__tag">اختياري</span></label>
+                <textarea class="order__input order__textarea" id="f-notes" name="notes" rows="4" maxlength="600" aria-describedby="hint-notes err-notes" placeholder="مثال: أسود وذهبي، وأجواء ألعاب…"></textarea>
+                <p class="order__hint" id="hint-notes">حتى 600 حرف</p>
+                <p class="order__error" id="err-notes"></p>
+              </div>
+
+              <div class="order__field">
+                <label class="order__label" for="f-discord">يوزرك في ديسكورد <span class="order__tag">مطلوب</span></label>
+                <input class="order__input order__input--ltr" id="f-discord" name="discord" type="text" maxlength="32" dir="ltr" required aria-describedby="hint-discord err-discord" placeholder="مثال: saud_plays…" autocapitalize="none" spellcheck="false">
+                <p class="order__hint" id="hint-discord">نكلمك عليه لتأكيد الطلب. بدون <bdi>@</bdi>.</p>
+                <p class="order__error" id="err-discord"></p>
+              </div>
+            </fieldset>
+
+            <!-- STEP 3 -->
+            <fieldset class="order__panel" data-panel="3" hidden>
+              <legend class="order__legend">المراجعة</legend>
+              <h2 class="order__subhead">راجع طلبك قبل النسخ</h2>
+              <dl class="order__sum">
+                <div><dt>سعر الباقة (مرة وحدة)</dt><dd data-r="once"></dd></div>
+                <div><dt>الدفعة المقدمة <bdi dir="ltr">50%</bdi>، قبل ما نبدأ</dt><dd data-r="deposit"></dd></div>
+                <div><dt>الباقي عند التسليم</dt><dd data-r="rest"></dd></div>
+                <div data-r-care-row hidden><dt>الصيانة الشهرية (اشتراك منفصل، خارج الدفعة المقدمة)</dt><dd data-r="monthly"></dd></div>
+              </dl>
+              <p class="order__hint">نتفق على طريقة الدفع في ديسكورد بعد ما نراجع طلبك</p>
+
+              <div class="order__edit">
+                <button type="button" class="btn btn--secondary" data-goto="1">عدّل الباقة</button>
+                <button type="button" class="btn btn--secondary" data-goto="2">عدّل بيانات السيرفر</button>
+              </div>
+
+              <div class="order__field">
+                <label class="order__check">
+                  <input type="checkbox" name="consent" id="f-consent" aria-describedby="err-consent">
+                  <span>قرأت <a href="terms.html" target="_blank" rel="noopener">الشروط</a> و<a href="privacy.html" target="_blank" rel="noopener">الخصوصية</a>، وأعرف أن الدفع <bdi dir="ltr">50%</bdi> قبل البدء والباقي عند التسليم، وأن الموقع ما يرسل طلبي وأنا ألصقه في ديسكورد بنفسي</span>
+                </label>
+                <p class="order__error" id="err-consent"></p>
+              </div>
+
+              <div class="order__actions">
+                <button type="button" class="btn btn--primary" data-copy><span data-copy-label>انسخ الطلب</span></button>
+              </div>
+              <div class="order__success" data-success hidden role="status" tabindex="-1">
+                <p class="order__success-text"><span class="ready-dot" aria-hidden="true"></span>طلبك منسوخ. الصقه لنا في ديسكورد، في رسالة خاصة أو في روم الطلبات.</p>
+                <div class="btn-row">
+                  <a class="btn btn--secondary" href="#discord">افتح ديسكورد</a>
+                  <a class="link" href="thanks.html">شوف الخطوات التالية</a>
+                </div>
+              </div>
+              <div class="order__manual" data-manual hidden>
+                <p class="order__error" role="alert">النسخ التلقائي ما اشتغل. حدد النص تحت وانسخه: <bdi>Ctrl+C</bdi> في الكمبيوتر، أو اضغط مطولاً في الجوال.</p>
+                <label class="order__label" for="f-manual">حدد النص وانسخه يدوياً</label>
+                <textarea class="order__input order__textarea" id="f-manual" readonly rows="10"></textarea>
+              </div>
+              <p class="order__hint">الموقع ما يرسل شي. طلبك محفوظ كمسودة في متصفحك فقط.</p>
+            </fieldset>
+
+            <div class="order__nav">
+              <button type="button" class="btn btn--secondary" data-prev hidden>رجوع للباقة</button>
+              <button type="button" class="btn btn--primary" data-next>التالي: بيانات السيرفر</button>
+            </div>
+
+            <div class="order__draft">
+              <p class="order__draft-msg" role="status" data-draft-msg>مسودتك محفوظة في متصفحك فقط</p>
+              <button type="button" class="order__draft-btn" data-draft-clear>امسح المسودة</button>
+              <div class="order__confirm" data-draft-confirm hidden>
+                <p>تمسح كل اللي كتبته؟ المسودة في متصفحك فقط، وما ترجع بعد المسح.</p>
+                <div class="btn-row">
+                  <button type="button" class="btn btn--secondary" data-draft-yes>امسح المسودة</button>
+                  <button type="button" class="btn btn--secondary" data-draft-no>خلّها</button>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <aside class="order__side" aria-label="معاينة طلبك">
+            <h2 class="order__side-title">معاينة طلبك</h2>
+            <div class="order__preview">
+              <div class="srv__head"><b><i>#</i>طلبات</b></div>
+              <div class="srv__msgs">
+                <div class="msg"><span class="av av--you" aria-hidden="true">أ</span><div>
+                  <div class="who"><b>أنت</b></div>
+                  <p class="order__empty" data-preview-empty>اختر باقة وتظهر هنا الرسالة اللي بتلصقها</p>
+                  <pre class="order__text" data-preview hidden></pre>
+                </div></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="order__bar" data-bar>
+        <p class="order__bar-info" data-bar-info>ما اخترت باقة للحين</p>
+        <button type="button" class="btn btn--primary" data-bar-next>التالي: بيانات السيرفر</button>
+      </div>
+    </section>
+  </main>
+  <div data-include="sections/footer.html"></div>
+<script src="js/config.js"></script>
+<script src="js/main.js" defer></script>
+<script src="js/order.js" defer></script>
+<script src="js/include.js" data-then="assets/system.js assets/motion/motion.js"></script>
+</body>
+</html>

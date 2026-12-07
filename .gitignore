@@ -1,0 +1,15 @@
+# Local tool caches (not part of the site)
+.taste-skill/
+graphify-out/
+_shots/
+
+# Dependencies, logs, secrets
+node_modules/
+*.log
+.env
+.env.*
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

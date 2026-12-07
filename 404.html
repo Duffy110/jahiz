@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-type="software" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="/">
+<meta name="robots" content="noindex">
+<title>الصفحة غير موجودة - جاهز</title>
+<meta name="description" content="الصفحة غير موجودة. ارجع للرئيسية أو شوف الباقات.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0d14">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <div data-include="sections/nav.html"></div>
+  <main id="main">
+    <section class="page" id="page" data-enter>
+      <div class="wrap">
+        <div class="page__center">
+          <p class="page__code" dir="ltr">404</p>
+          <p class="page__kicker">ضعت؟ عادي</p>
+          <h1 class="page__title">هذي الصفحة غير موجودة</h1>
+          <p class="page__lead">يمكن الرابط قديم أو فيه حرف ناقص</p>
+          <div class="page__actions">
+            <a class="btn btn--primary" href="index.html">ارجع للرئيسية</a>
+            <a class="btn btn--secondary" href="index.html#pricing">شوف الباقات</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="sections/footer.html"></div>
+<script src="js/config.js"></script>
+<script src="js/main.js" defer></script>
+<script src="js/include.js" data-then="assets/system.js assets/motion/motion.js"></script>
+</body>
+</html>

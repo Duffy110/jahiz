@@ -1,0 +1,38 @@
+﻿/* Jahiz v2 tokens: "Night ink and lime" (company/design/DESIGN.md). Load after assets/system.css.
+   system.css reads the --p-* palette (start.mjs block, ground re-tinted to unslop's ink ramp);
+   the rest are Jahiz's own. */
+:root {
+  color-scheme: dark;         /* native select lists, checkboxes and scrollbars follow the dark page */
+  --p-bg: #0b0d14; --p-surface: #11141c; --p-ink: #eef0f5; --p-muted: #7a8296;
+  --p-accent: #dafa9c; --p-accent-ink: #0b0d14; --p-action: #dafa9c; --p-action-ink: #0b0d14;
+  --p-inv-bg: #ffffff; --p-inv-surface: #ececec; --p-inv-ink: #0f0f0f; --p-inv-muted: #5f5f5f;
+  --p-inv-accent: #0f0f0f; --p-inv-accent-ink: #ffffff; --p-inv-action: #0f0f0f; --p-inv-action-ink: #ffffff;
+  --font-display: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: 0;      /* Arabic is never tracked (unslop rtl.md) */
+  --display-tracking-xl: 0;
+  --ly-scale: 0.98;
+
+  /* grounds */
+  --g-main: #0b0d14;
+  --g-alt: #11141c;
+  --g-dark: #07080d;
+  --card-on-alt: #161a24;
+  --raised: #1a1e28;
+  --text: #a3a9b8;            /* running text, 8.3:1 on the canvas */
+  --hair: rgba(238, 240, 245, .08);
+  --hair-strong: rgba(238, 240, 245, .16);
+  --action-hover: #e3fbb5;
+  --error-text: #ff9a8a;
+  --warn: #f5c26b;
+
+  /* the lit sky ground behind UI */
+  --lit-bg: #c6d3df; --lit-surface: #d6e0e9; --lit-ink: #25303a;
+
+  /* the server window */
+  --ui-bg: #1a1e28; --ui-rail: #11141c; --ui-chans: #151923; --ui-hover: #242938;
+  --ui-line: rgba(238, 240, 245, .08); --ui-text: #dfe2ea; --ui-muted: #8f96a8;
+  --role-owner: #f5c26b; --role-admin: #7fb2e5; --role-vip: #f29b8f; --role-member: #9aa0a6;
+}
